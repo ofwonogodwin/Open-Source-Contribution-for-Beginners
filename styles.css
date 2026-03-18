@@ -1,0 +1,175 @@
+:root {
+    --blue-900: #0f2f4f;
+    --blue-700: #1f5a8a;
+    --blue-500: #2c7fb8;
+    --blue-300: #7ec8e3;
+    --blue-100: #eaf5fc;
+    --white: #ffffff;
+    --text: #1e2a36;
+    --muted: #5b6b79;
+    --shadow: 0 10px 24px rgba(15, 47, 79, 0.12);
+    --radius: 14px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text);
+    background: linear-gradient(180deg, var(--blue-100) 0%, #f8fbff 100%);
+    line-height: 1.6;
+}
+
+.container {
+    width: min(100% - 2rem, 1000px);
+    margin-inline: auto;
+}
+
+.site-header {
+    background: linear-gradient(120deg, var(--blue-900), var(--blue-500));
+    color: var(--white);
+    padding: 2.25rem 0;
+    box-shadow: var(--shadow);
+}
+
+.site-header h1 {
+    margin: 0;
+    font-size: clamp(1.6rem, 4vw, 2.3rem);
+}
+
+.subtitle {
+    margin-top: 0.35rem;
+    opacity: 0.95;
+}
+
+main {
+    padding: 2rem 0 3rem;
+}
+
+.intro-card,
+.form-section,
+.template-section {
+    background: var(--white);
+    border-radius: var(--radius);
+    padding: 1.25rem;
+    box-shadow: var(--shadow);
+    margin-bottom: 1.5rem;
+}
+
+.contributors-section h2,
+.form-section h2,
+.template-section h2,
+.intro-card h2 {
+    margin-top: 0;
+}
+
+.contributors-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+}
+
+.contributor-card {
+    background: var(--white);
+    border: 1px solid #d8e7f5;
+    border-radius: 12px;
+    padding: 1rem;
+    box-shadow: 0 6px 14px rgba(31, 90, 138, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.contributor-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--blue-300);
+    box-shadow: 0 12px 22px rgba(31, 90, 138, 0.18);
+}
+
+.contributor-card h3 {
+    margin: 0 0 0.35rem;
+    color: var(--blue-900);
+}
+
+.contact {
+    margin: 0;
+    color: var(--muted);
+}
+
+.date {
+    display: inline-block;
+    margin-top: 0.65rem;
+    font-size: 0.9rem;
+    color: var(--blue-700);
+    background: var(--blue-100);
+    padding: 0.2rem 0.5rem;
+    border-radius: 999px;
+}
+
+.contributor-form {
+    display: grid;
+    gap: 0.6rem;
+}
+
+.contributor-form input {
+    border: 1px solid #c6d9ea;
+    border-radius: 10px;
+    padding: 0.65rem 0.75rem;
+    font-size: 1rem;
+}
+
+.contributor-form input:focus {
+    outline: 3px solid rgba(126, 200, 227, 0.45);
+    border-color: var(--blue-500);
+}
+
+.contributor-form button {
+    width: fit-content;
+    border: 0;
+    background: var(--blue-700);
+    color: var(--white);
+    padding: 0.7rem 1rem;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.contributor-form button:hover {
+    background: var(--blue-900);
+}
+
+.template-section pre {
+    margin: 0;
+    padding: 1rem;
+    background: #0b1f32;
+    color: #d8ecff;
+    border-radius: 10px;
+    overflow-x: auto;
+}
+
+.simple-grid {
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+}
+
+.site-footer {
+    background: #0d2b46;
+    color: #d7e7f6;
+    text-align: center;
+    padding: 1.2rem 0;
+}
+
+@media (max-width: 640px) {
+    .site-header {
+        padding: 1.75rem 0;
+    }
+
+    main {
+        padding-top: 1.35rem;
+    }
+
+    .contributor-form button {
+        width: 100%;
+    }
+}

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Open Source Workshop 2024</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1>Open Source Workshop 2024</h1>
+            <p class="subtitle">Open Source Workshop Contributors</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="intro-card">
+            <h2>Welcome Contributors</h2>
+            <p>
+                This project is beginner-friendly. Add your details below to practice your
+                first open source contribution.
+            </p>
+        </section>
+
+        <section class="contributors-section" id="contributors">
+            <h2>Contributors</h2>
+            <div class="contributors-grid" id="contributorsGrid">
+                <!-- START: Add new contributor cards below this line -->
+                <article class="contributor-card">
+                    <h3>Jane Doe</h3>
+                    <p class="contact">jane.doe@example.com</p>
+                    <span class="date">2024-03-18</span>
+                </article>
+
+                <article class="contributor-card">
+                    <h3>John Smith</h3>
+                    <p class="contact">@johnsmith</p>
+                    <span class="date">2024-03-19</span>
+                </article>
+                <!-- END: Add new contributor cards above this line -->
+            </div>
+        </section>
+
+        <section class="form-section" id="add-contributor">
+            <h2>Add a New Contributor</h2>
+            <p>Fill out this form to preview your contributor card on this page.</p>
+
+            <form id="contributorForm" class="contributor-form">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" placeholder="Your full name" required />
+
+                <label for="contact">Contact (Email or Social)</label>
+                <input id="contact" name="contact" type="text" placeholder="your.email@example.com or @yourhandle"
+                    required />
+
+                <label for="dateAdded">Date Added</label>
+                <input id="dateAdded" name="dateAdded" type="date" required />
+
+                <button type="submit">Add Contributor</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>Made for Open Source Workshop Contributors</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
